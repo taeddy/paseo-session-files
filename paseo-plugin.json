@@ -1,0 +1,9 @@
+{
+  "id": "paseo-session-files",
+  "name": "Session files",
+  "description": "Lists files created or modified by an agent session with current text previews.",
+  "media": [],
+  "requirements": {
+    "paseo": ">=0.13.0"
+  }
+}
